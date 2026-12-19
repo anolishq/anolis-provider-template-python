@@ -7,7 +7,7 @@ license = { text = "Apache-2.0" }
 requires-python = ">=3.11"
 dependencies = [
     # The Python provider SDK. Not on PyPI yet: pinned to a commit on its main branch.
-    "anolis-provider-sdk @ git+https://github.com/anolishq/anolis-provider-sdk-python@a92828a3acaa8c2df7dc5d6d5724579164222308",
+    "anolis-provider-sdk @ git+https://github.com/anolishq/anolis-provider-sdk-python@b9f93a45fad31fb3d7fc6c4d1a9201441b7bd133",
 ]
 
 [project.optional-dependencies]

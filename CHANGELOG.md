@@ -14,3 +14,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - A release workflow publishing what `install.sh` and the Workbench read, plus
   the tagged source for the ADPP compatibility matrix.
 - `scripts/rename.sh`, which renames the provider after "Use this template".
+
+### Fixed
+
+- The workbench can import the provider's config schema. `--config-schema` left out
+  `provider_version`, which the workbench requires (anolishq/anolis-protocol#119).
